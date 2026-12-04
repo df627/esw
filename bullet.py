@@ -5,3 +5,4 @@ class Bullet:
         self.speed = speed
         self.position = np.array([x, y])
         self.power = power
+        self.ready = 1
