@@ -464,6 +464,8 @@ while True:
     if bullet2.position[0] == 240:
         bullet2.speed = -10
     if bullet2.position[0] == 10:
+        bullet2.speed = 0
+    if bullet2.position[0] == 10 and bullet2.position[1] == player[1]:
         bullet2.ready = 1
 
     if enemy1.time > 0:
@@ -534,7 +536,7 @@ while True:
 
     if bulletNumberUp.run and score >= 500:
         move(bulletNumberUp, 255, 255, 255, 6)
-    if player[1] == powerUp.position[1] and check(bulletNumberUp, 6):
+    if player[1] == bulletNumberUp.position[1] and check(bulletNumberUp, 6):
         bulletNumberUp.run = 0
         bulletNumber += 1
     else:
